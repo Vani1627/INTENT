@@ -135,6 +135,4 @@ benchmark and not a general language-performance result.
 - `LICENSE` — MIT License
 - `docs\roadmap.md` — follow-up roadmap and known boundaries
 
-The MIT License does not include an express patent license. Publicly publishing
-the project may affect future patent options; consult an Indian patent
-professional before release if patent protection is important to you.
+
