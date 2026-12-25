@@ -1,0 +1,8 @@
+number[] values = [4, 8, 15]
+
+function square(number value) {
+    return value * value
+}
+
+show square(values[1])
+show length(values)

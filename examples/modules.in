@@ -1,0 +1,3 @@
+import "../stdlib/math.in"
+
+show square(7)

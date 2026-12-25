@@ -1,0 +1,28 @@
+# Build outputs
+/build/
+/build-cmake/
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+*.lib
+*.exp
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+
+# Local scratch files and obsolete snapshots
+/compile_log.txt
+/error.txt
+/functions_test.in
+/intent_v010_main.cpp
+/test.cpp
+/test.s
+/src/
+/compiler/main_v*_backup.cpp
+
+# Example output
+/examples/intent-output.txt

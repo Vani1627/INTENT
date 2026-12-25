@@ -1,0 +1,20 @@
+number[] marks = [90, 85, 95]
+
+show marks
+show marks[0]
+
+marks[1] = 88
+
+show marks
+show marks[1]
+
+show length(marks)
+
+function add(number a, number b) {
+    number result = a + b
+    return result
+}
+
+show add(10, 20)
+
+show "INTENT v0.11 arrays working!"

@@ -1,0 +1,6 @@
+function add(number a, number b) {
+    return a + b
+}
+
+number result = add(10, 20)
+show result

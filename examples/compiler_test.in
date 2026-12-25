@@ -1,0 +1,6 @@
+show 10 + 20
+show 100 - 90
+show 10 * 20
+show 100 / 50
+string name = "Welcome to INTENT!"
+show name

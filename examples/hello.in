@@ -1,0 +1,11 @@
+# Basic typed values and number arrays.
+number age = 24
+string name = "INTENT"
+boolean isLearning = true
+number[] marks = [85, 90, 95]
+
+show age
+show name
+show isLearning
+show marks
+show length(marks)

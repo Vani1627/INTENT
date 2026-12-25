@@ -1,0 +1,7 @@
+function square(number value) {
+    return value * value
+}
+
+function cube(number value) {
+    return value * value * value
+}

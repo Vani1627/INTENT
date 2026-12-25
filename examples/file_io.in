@@ -1,0 +1,4 @@
+# Files are resolved relative to this .in file.
+show writeFile("intent-output.txt", "INTENT file I/O\n")
+show appendFile("intent-output.txt", "Second line\n")
+show readFile("intent-output.txt")

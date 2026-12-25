@@ -1,0 +1,27 @@
+# Logical operators short-circuit and require boolean operands.
+boolean canContinue = true and not false
+show canContinue
+
+# Block declarations can shadow an outer variable.
+number score = 10
+if canContinue {
+    number score = 20
+    show score
+}
+show score
+
+# continue skips this iteration; break exits the nearest loop.
+number index = 0
+while index < 8 {
+    index = index + 1
+    if index == 2 {
+        continue
+    }
+    if index == 6 {
+        break
+    }
+    show index
+}
+
+show sqrt(81)
+show toNumber("42")

@@ -1,0 +1,9 @@
+number index = 0
+number total = 0
+
+while index < 10000 {
+    total = total + index
+    index = index + 1
+}
+
+show total
